@@ -4,7 +4,6 @@ Windows 桌面小玩具：一群围着红围巾的奶蛙从天上掉下来，堆
 
 **Plus 是独立维护的增强版仓库**，和原版 [`zaizai095/xiaxuewale`](https://github.com/zaizai095/xiaxuewale) 分开走：原版保持轻量稳定，Plus 用来放新玩法和新交互。
 
-![奶蛙站在窗口顶边](docs/screenshot-desktop.png)
 
 ## Plus 比原版多了什么
 
