@@ -1,0 +1,17 @@
+# 构建产物
+bin/
+obj/
+out/
+*.exe
+*.pdb
+
+# 工具临时文件
+tools/spritetmp/
+tools/效果_*.png
+tools/final_full*.png
+tools/preview_*.png
+__pycache__/
+
+# 本地配置
+*.user
+settings.txt
